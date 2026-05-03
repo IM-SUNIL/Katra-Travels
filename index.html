@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katra Travels | Explore Heaven on Earth</title>
+    <meta name="description" content="Katra Travels is a trusted travel agency providing affordable and premium travel experiences in Kashmir, Himachal, Vaishno Devi, Rajasthan, and Delhi.">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Katra Travels</a>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="packages.html">Packages</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="tel:9906130577" class="btn btn-primary">Call Now</a>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background-image: url('images/hero-bg.png');">
+        <div class="hero-content container">
+            <h1>Explore Heaven on Earth with Katra Travels</h1>
+            <p>Affordable and premium tour packages for your dream destination.</p>
+            
+            <!-- Quick Search Bar -->
+            <div class="hero-search-bar">
+                <form action="packages.html" method="get">
+                    <div class="search-input-group">
+                        <i class="fas fa-search"></i>
+                        <input type="text" name="query" placeholder="Where do you want to go? (e.g., Kashmir, Manali)">
+                        <button type="submit" class="btn btn-primary">Search</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="packages.html" class="btn btn-primary">View Packages</a>
+                <a href="contact.html" class="btn btn-outline">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Packages -->
+    <section class="featured-packages container">
+        <h2 class="section-title">Featured Packages</h2>
+        
+        <div class="slider-container" id="packages-slider">
+            <div class="slider-wrapper packages-grid">
+                <!-- Package 1 -->
+            <div class="package-card">
+                <div class="package-img">
+                    <img src="images/kashmir1.png" alt="Kashmir 5 Days Package">
+                </div>
+                <div class="package-content">
+                    <h3 class="package-title">Kashmir 5 Days Package</h3>
+                    <div class="package-price">₹15,000 / person</div>
+                    <div class="package-meta">
+                        <span><i class="far fa-clock"></i> 4N/5D</span>
+                        <span><i class="fas fa-star"></i> 4.8</span>
+                    </div>
+                    <p class="package-desc">Experience the breathtaking beauty of Gulmarg, Pahalgam, and Dal Lake with our premium Kashmir tour.</p>
+                    <a href="packages.html" class="btn btn-primary" style="width: 100%; display: block;">View Details</a>
+                </div>
+            </div>
+
+            <!-- Package 2 -->
+            <div class="package-card">
+                <div class="package-img">
+                    <img src="images/himachal1.png" alt="Himachal Tour">
+                </div>
+                <div class="package-content">
+                    <h3 class="package-title">Himachal Adventure</h3>
+                    <div class="package-price">₹12,500 / person</div>
+                    <div class="package-meta">
+                        <span><i class="far fa-clock"></i> 5N/6D</span>
+                        <span><i class="fas fa-star"></i> 4.7</span>
+                    </div>
+                    <p class="package-desc">Discover the majestic snow-capped mountains of Manali, Shimla, and Rohtang Pass.</p>
+                    <a href="packages.html" class="btn btn-primary" style="width: 100%; display: block;">View Details</a>
+                </div>
+            </div>
+
+            <!-- Package 3 -->
+            <div class="package-card">
+                <div class="package-img">
+                    <img src="images/vaishnodevi1.png" alt="Vaishno Devi Darshan">
+                </div>
+                <div class="package-content">
+                    <h3 class="package-title">Vaishno Devi Darshan</h3>
+                    <div class="package-price">₹6,000 / person</div>
+                    <div class="package-meta">
+                        <span><i class="far fa-clock"></i> 2N/3D</span>
+                        <span><i class="fas fa-star"></i> 4.9</span>
+                    </div>
+                    <p class="package-desc">A spiritual journey to the holy shrine of Mata Vaishno Devi including helicopter and hotel options.</p>
+                    <a href="packages.html" class="btn btn-primary" style="width: 100%; display: block;">View Details</a>
+                </div>
+            </div>
+        </div>
+        <div class="slider-dots" id="packages-dots"></div>
+        </div>
+        
+        <div class="view-all-btn">
+            <a href="packages.html" class="btn btn-outline" style="color: var(--primary-color); border-color: var(--primary-color);">View All Packages <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-us" style="background-color: var(--white);">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-wallet"></i></div>
+                    <h3 class="feature-title">Affordable Pricing</h3>
+                    <p class="feature-desc">We offer the best competitive prices without compromising on the quality of your trip.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+                    <h3 class="feature-title">Trusted Service</h3>
+                    <p class="feature-desc">Hundreds of happy travelers trust us for their vacations and spiritual journeys.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-car"></i></div>
+                    <h3 class="feature-title">Experienced Drivers</h3>
+                    <p class="feature-desc">Professional and knowledgeable drivers ensuring a safe and comfortable ride.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-hotel"></i></div>
+                    <h3 class="feature-title">Comfortable Hotels</h3>
+                    <p class="feature-desc">We partner with top-rated hotels to provide you with a relaxing and luxurious stay.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="slider-container" id="testimonials-slider">
+                <div class="slider-wrapper testimonials-grid">
+                    <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Amazing experience with Katra Travels! The Kashmir package was perfectly organized. The hotels were great and the driver was very polite."</p>
+                    <p class="testimonial-author">- Sham Sunder Sanmotra</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"We booked the Vaishno Devi tour and everything went smoothly. Highly recommend their services for a hassle-free trip."</p>
+                    <p class="testimonial-author">- Raj Kumar</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Very affordable prices and excellent service. Our family trip to Himachal was memorable thanks to Katra Travels."</p>
+                    <p class="testimonial-author">- Anil Gupta</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The entire booking process was easy. The team is very responsive and helpful. Great agency for Northern India tours."</p>
+                    <p class="testimonial-author">- Hiren Gupta</p>
+                </div>
+            </div>
+            <div class="slider-dots" id="testimonials-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Counters Section -->
+    <section class="impact-counters">
+        <div class="container">
+            <div class="counters-grid">
+                <div class="counter-box">
+                    <div class="counter-icon"><i class="fas fa-smile-beam"></i></div>
+                    <div class="counter-number" data-target="5000">0</div>
+                    <p class="counter-label">Happy Travelers</p>
+                </div>
+                <div class="counter-box">
+                    <div class="counter-icon"><i class="fas fa-map-marked-alt"></i></div>
+                    <div class="counter-number" data-target="50">0</div>
+                    <p class="counter-label">Destinations</p>
+                </div>
+                <div class="counter-box">
+                    <div class="counter-icon"><i class="fas fa-calendar-check"></i></div>
+                    <div class="counter-number" data-target="15">0</div>
+                    <p class="counter-label">Years Experience</p>
+                </div>
+                <div class="counter-box">
+                    <div class="counter-icon"><i class="fas fa-star"></i></div>
+                    <div class="counter-number" data-target="1000">0</div>
+                    <p class="counter-label">5-Star Reviews</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" style="background-color: var(--white);">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">What is included in the tour packages? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Most of our packages include hotel accommodations, daily breakfast and dinner, private AC cab for sightseeing, and all toll/parking taxes. Flights and train tickets are usually excluded unless specified.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How can I book a tour? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>You can book by contacting us via WhatsApp, phone call, or by filling out the inquiry form on our Contact page. We require a minimal advance payment to confirm your booking.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Do you offer customized packages? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Yes! We specialize in creating customized itineraries based on your budget, number of days, and specific interests. Just let us know your requirements.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What is your cancellation policy? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Cancellations made 15 days prior to the travel date receive a full refund (minus minimal processing fees). For later cancellations, a percentage of the booking amount will be deducted as per hotel policies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container newsletter-container">
+            <div class="newsletter-content">
+                <h2>Get Exclusive Travel Deals!</h2>
+                <p>Subscribe to our newsletter and be the first to know about special discounts and new tour packages.</p>
+            </div>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2>Book your dream trip today!</h2>
+            <a href="https://wa.me/919906130577" class="btn btn-outline" target="_blank" style="font-size: 1.1rem; padding: 12px 30px;">
+                <i class="fab fa-whatsapp"></i> Contact Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Katra Travels</h3>
+                    <p>Your trusted travel partner for memorable journeys across India. We specialize in providing the best tour packages at affordable prices.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="packages.html">Tour Packages</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone-alt"></i> +91 9906130577</p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:katratravel@gmail.com">katratravel@gmail.com</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> Katra, Jammu & Kashmir, India</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Katra Travels. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button (Hidden on Mobile) -->
+    <a href="https://wa.me/919906130577" class="whatsapp-float desktop-only" target="_blank" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:9906130577" class="bottom-action">
+            <i class="fas fa-phone-alt"></i>
+            <span>Call</span>
+        </a>
+        <a href="https://wa.me/919906130577" class="bottom-action whatsapp" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            <span>WhatsApp</span>
+        </a>
+        <a href="mailto:katratravel@gmail.com" class="bottom-action">
+            <i class="fas fa-envelope"></i>
+            <span>Email</span>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
